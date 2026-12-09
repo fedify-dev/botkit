@@ -180,18 +180,21 @@ with a self-hosted deployment.
 <!-- hongdown-enable -->
 
 
-FediChatBot
------------
+Fediverse Wrapped
+-----------------
 
-<img src="https://raw.githubusercontent.com/fedify-dev/fedichatbot/refs/heads/main/logo.png" width="128" height="128">
+<img src="https://raw.githubusercontent.com/54GradSoftware/fediverse-wrapped/main/static/avatar.png" width="128" height="128">
 
-[FediChatBot] is an LLM-powered chatbot for fediverse, of course, built on top
-of BotKit.  It consists of about 350 lines of code, and it's a good example of
-how to build a chatbot with BotKit.  You can find the source code at:
-<https://github.com/fedify-dev/fedichatbot>.
+[Fediverse Wrapped] is a bot built on top of BotKit that replies to a mention
+with your year in review: shareable images built from your public posts of
+the last 365 days.  You can find the source code at:
+<https://github.com/54GradSoftware/fediverse-wrapped>.
 
-If you want to try FediChatBot, follow [@FediChatBot@fedichatbot.deno.dev] on
-your fediverse instance.  You can mention it or send a direct message to it.
+If you want to try Fediverse Wrapped, mention
+[@fediwrapped\_en@wrapped.fedw.eu] (English) or
+[@fediwrapped\_de@wrapped.fedw.eu] (German) on your fediverse instance,
+publicly or in a direct message.
 
-[FediChatBot]: https://github.com/fedify-dev/fedichatbot
-[@FediChatBot@fedichatbot.deno.dev]: https://fedichatbot.deno.dev/
+[Fediverse Wrapped]: https://github.com/54GradSoftware/fediverse-wrapped
+[@fediwrapped\_en@wrapped.fedw.eu]: https://wrapped.fedw.eu/@fediwrapped_en
+[@fediwrapped\_de@wrapped.fedw.eu]: https://wrapped.fedw.eu/@fediwrapped_de
