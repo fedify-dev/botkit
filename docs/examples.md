@@ -183,7 +183,7 @@ with a self-hosted deployment.
 Fediverse Wrapped
 -----------------
 
-<img src="https://raw.githubusercontent.com/54GradSoftware/fediverse-wrapped/main/static/avatar.png" width="128" height="128">
+<img src="https://raw.githubusercontent.com/54GradSoftware/fediverse-wrapped/main/static/avatar.png" width="128" height="128" alt="The Fediverse symbol and the word 'wrapped'">
 
 [Fediverse Wrapped] is a bot built on top of BotKit that replies to a mention
 with your year in review: shareable images built from your public posts of
