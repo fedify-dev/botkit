@@ -41,7 +41,7 @@ To be released.
  -  Fixed delivery of follow requests, acceptances, rejections, and unfollows
     between bots hosted on the same instance, including follow requests to
     account migration targets on that instance.  [[#49], [#56]]
- -  Upgraded Fedify to 2.4.6, which adds support for [FEP-ef61] portable
+ -  Upgraded Fedify to 2.4.7, which adds support for [FEP-ef61] portable
     objects and hardens HTTP Signature verification and document loading.
 
 [FEP-044f]: https://w3id.org/fep/044f
@@ -78,6 +78,21 @@ To be released.
  -  Added persistent account migration state through `getSuccessor()` and
     atomic, write-once `setSuccessor()`, keeping moved bots inactive across
     restarts.  [[#47], [#50], [#57]]
+
+
+Version 0.5.10
+--------------
+
+Released on December 20, 2026.
+
+### @fedify/botkit
+
+ -  Upgraded Fedify to 2.3.17, which fixes a security vulnerability in
+    RFC 9421 HTTP signature verification.  Fedify now requires signatures
+    to cover the relevant parts of the request.
+    [[Fedify GHSA-hf54-gfqq-c65c]]
+
+[Fedify GHSA-hf54-gfqq-c65c]: https://github.com/fedify-dev/fedify/security/advisories/GHSA-hf54-gfqq-c65c
 
 
 Version 0.5.9
@@ -502,6 +517,20 @@ Released on July 8, 2026.
 
 [#12]: https://github.com/fedify-dev/botkit/issues/12
 [#35]: https://github.com/fedify-dev/botkit/pull/35
+
+
+Version 0.4.13
+--------------
+
+Released on December 20, 2026.
+
+### @fedify/botkit
+
+ -  Upgraded Fedify to 2.1.33, which fixes a security vulnerability in
+    RFC 9421 HTTP signature verification.  Fedify now requires signatures
+    to cover the relevant parts of the request.  \[[GHSA-hf54-gfqq-c65c]]
+
+[GHSA-hf54-gfqq-c65c]: https://github.com/fedify-dev/fedify/security/advisories/GHSA-hf54-gfqq-c65c
 
 
 Version 0.4.12
