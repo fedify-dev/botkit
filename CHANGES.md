@@ -4,7 +4,7 @@ BotKit changelog
 Version 0.4.13
 --------------
 
-To be released.
+Released on December 20, 2026.
 
 ### @fedify/botkit
 
