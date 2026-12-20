@@ -15,20 +15,20 @@ minimumReleaseAgeExclude:
 
 # Keep the JSR dependency tree used by the docs on the 2.3 line.
 overrides:
-  "@jsr/fedify__fedify": ~2.3.16
-  "@jsr/fedify__uri-template": ~2.3.16
-  "@jsr/fedify__vocab": ~2.3.16
-  "@jsr/fedify__vocab-runtime": ~2.3.16
-  "@jsr/fedify__webfinger": ~2.3.16
+  "@jsr/fedify__fedify": ~2.3.17
+  "@jsr/fedify__uri-template": ~2.3.17
+  "@jsr/fedify__vocab": ~2.3.17
+  "@jsr/fedify__vocab-runtime": ~2.3.17
+  "@jsr/fedify__webfinger": ~2.3.17
 
 catalog:
-  "@fedify/denokv": "jsr:@fedify/denokv@~2.3.16"
-  "@fedify/fedify": ~2.3.16
-  "@fedify/postgres": ~2.3.16
-  "@fedify/redis": ~2.3.16
-  "@fedify/sqlite": ~2.3.16
-  "@fedify/vocab": ~2.3.16
-  "@fedify/vocab-runtime": ~2.3.16
+  "@fedify/denokv": "jsr:@fedify/denokv@~2.3.17"
+  "@fedify/fedify": ~2.3.17
+  "@fedify/postgres": ~2.3.17
+  "@fedify/redis": ~2.3.17
+  "@fedify/sqlite": ~2.3.17
+  "@fedify/vocab": ~2.3.17
+  "@fedify/vocab-runtime": ~2.3.17
   "@js-temporal/polyfill": ^0.5.1
   "@logtape/logtape": ^2.2.3
   hono: ^4.12.27

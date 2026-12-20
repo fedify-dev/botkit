@@ -1,17 +1,17 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@fedify/denokv@~2.3.16": "2.3.16",
-    "jsr:@fedify/fedify@^2.3.16": "2.3.16",
-    "jsr:@fedify/fedify@~2.3.16": "2.3.16",
+    "jsr:@fedify/denokv@~2.3.17": "2.3.17",
+    "jsr:@fedify/fedify@^2.3.17": "2.3.17",
+    "jsr:@fedify/fedify@~2.3.17": "2.3.17",
     "jsr:@fedify/markdown-it-hashtag@0.3": "0.3.0",
     "jsr:@fedify/markdown-it-mention@0.3": "0.3.0",
-    "jsr:@fedify/uri-template@^2.3.16": "2.3.16",
-    "jsr:@fedify/vocab-runtime@^2.3.16": "2.3.16",
-    "jsr:@fedify/vocab-runtime@~2.3.16": "2.3.16",
-    "jsr:@fedify/vocab@^2.3.16": "2.3.16",
-    "jsr:@fedify/vocab@~2.3.16": "2.3.16",
-    "jsr:@fedify/webfinger@^2.3.16": "2.3.16",
+    "jsr:@fedify/uri-template@^2.3.17": "2.3.17",
+    "jsr:@fedify/vocab-runtime@^2.3.17": "2.3.17",
+    "jsr:@fedify/vocab-runtime@~2.3.17": "2.3.17",
+    "jsr:@fedify/vocab@^2.3.17": "2.3.17",
+    "jsr:@fedify/vocab@~2.3.17": "2.3.17",
+    "jsr:@fedify/webfinger@^2.3.17": "2.3.17",
     "jsr:@hongminhee/x-forwarded-fetch@0.2": "0.2.0",
     "jsr:@hono/hono@^4.12.27": "4.13.19",
     "jsr:@logtape/logtape@^2.2.0": "2.4.2",
@@ -66,21 +66,21 @@
     "npm:xss@^1.0.15": "1.0.15"
   },
   "jsr": {
-    "@fedify/denokv@2.3.16": {
-      "integrity": "c3d9a2f27ffee52768a4e4859dc52832459f56cf7251ce595504d328b42985c4",
+    "@fedify/denokv@2.3.17": {
+      "integrity": "53cca740be1e5bd6a93fb9aaf8db972f81f0e0a03e454dfd070c2b796149e0d8",
       "dependencies": [
-        "jsr:@fedify/fedify@^2.3.16",
+        "jsr:@fedify/fedify@^2.3.17",
         "npm:es-toolkit"
       ]
     },
-    "@fedify/fedify@2.3.16": {
-      "integrity": "efea73fab942c2b46ce2bb0dc774f6142815b48b4a39dfa076d24e5305b3d75b",
+    "@fedify/fedify@2.3.17": {
+      "integrity": "1f93c96a1a99f9f27cc31aaf31fefaa160bdd01671c9da16ff35fae18aaae8ad",
       "dependencies": [
-        "jsr:@fedify/fedify@^2.3.16",
-        "jsr:@fedify/uri-template@^2.3.16",
-        "jsr:@fedify/vocab-runtime@^2.3.16",
-        "jsr:@fedify/vocab@^2.3.16",
-        "jsr:@fedify/webfinger@^2.3.16",
+        "jsr:@fedify/fedify@^2.3.17",
+        "jsr:@fedify/uri-template@^2.3.17",
+        "jsr:@fedify/vocab-runtime@^2.3.17",
+        "jsr:@fedify/vocab@^2.3.17",
+        "jsr:@fedify/webfinger@^2.3.17",
         "jsr:@logtape/logtape@^2.2.0",
         "npm:@opentelemetry/api",
         "npm:@opentelemetry/sdk-metrics",
@@ -105,21 +105,21 @@
         "npm:@types/markdown-it"
       ]
     },
-    "@fedify/uri-template@2.3.16": {
-      "integrity": "10bbed500e88794c831998c6fe99693ca7537ffd92c1827b404c056ec121b8bc"
+    "@fedify/uri-template@2.3.17": {
+      "integrity": "75b25f10321b9b752d2dc5b9edf18a95d1c5371c4682701c17d7255ac9eaddd2"
     },
-    "@fedify/vocab@2.3.16": {
-      "integrity": "85f851849dd5eeb0322344f9b08fd5e9d93719032de4a139b6738545c5dbadfb",
+    "@fedify/vocab@2.3.17": {
+      "integrity": "57e43528a3c8359273c2bdc04b9971c0909dfbb765072a4e802ee20fdbf1e933",
       "dependencies": [
-        "jsr:@fedify/vocab-runtime@^2.3.16",
-        "jsr:@fedify/webfinger@^2.3.16",
+        "jsr:@fedify/vocab-runtime@^2.3.17",
+        "jsr:@fedify/webfinger@^2.3.17",
         "jsr:@logtape/logtape@^2.2.0",
         "npm:@opentelemetry/api",
         "npm:es-toolkit"
       ]
     },
-    "@fedify/vocab-runtime@2.3.16": {
-      "integrity": "9c7cb594e4170cf50fb40f92306a35ca37f1199595c07999e52a8c083a73975c",
+    "@fedify/vocab-runtime@2.3.17": {
+      "integrity": "c7b155d88034931554e46e21d1944b718429461768ef163f6765f57cb8f93aed",
       "dependencies": [
         "jsr:@logtape/logtape@^2.2.0",
         "npm:@multiformats/base-x",
@@ -131,10 +131,10 @@
         "npm:undici"
       ]
     },
-    "@fedify/webfinger@2.3.16": {
-      "integrity": "d6dffd3be02db078aee2d9506380983da37cf45fefd84e09c7ca515c7be8142b",
+    "@fedify/webfinger@2.3.17": {
+      "integrity": "1d2b84110e4f577dddfd9f51d5f1e6c76e499efb82f6901d80843130454e957f",
       "dependencies": [
-        "jsr:@fedify/vocab-runtime@^2.3.16",
+        "jsr:@fedify/vocab-runtime@^2.3.17",
         "jsr:@logtape/logtape@^2.2.0",
         "npm:@opentelemetry/api"
       ]
@@ -1007,10 +1007,10 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@fedify/denokv@~2.3.16",
-      "jsr:@fedify/fedify@~2.3.16",
-      "jsr:@fedify/vocab-runtime@~2.3.16",
-      "jsr:@fedify/vocab@~2.3.16",
+      "jsr:@fedify/denokv@~2.3.17",
+      "jsr:@fedify/fedify@~2.3.17",
+      "jsr:@fedify/vocab-runtime@~2.3.17",
+      "jsr:@fedify/vocab@~2.3.17",
       "jsr:@hongminhee/x-forwarded-fetch@0.2",
       "jsr:@hono/hono@^4.12.27",
       "jsr:@logtape/logtape@^2.2.3",
@@ -1033,8 +1033,8 @@
         "dependencies": [
           "jsr:@fedify/markdown-it-hashtag@0.3",
           "jsr:@fedify/markdown-it-mention@0.3",
-          "jsr:@fedify/vocab-runtime@~2.3.16",
-          "jsr:@fedify/vocab@~2.3.16",
+          "jsr:@fedify/vocab-runtime@~2.3.17",
+          "jsr:@fedify/vocab@~2.3.17",
           "npm:html-entities@^2.6.0",
           "npm:markdown-it@^14.3.0",
           "npm:mime-db@^1.54.0",
@@ -1058,7 +1058,7 @@
       },
       "packages/botkit-postgres": {
         "dependencies": [
-          "jsr:@fedify/vocab@~2.3.16",
+          "jsr:@fedify/vocab@~2.3.17",
           "npm:postgres@^3.4.9"
         ],
         "packageJson": {
@@ -1072,8 +1072,8 @@
       },
       "packages/botkit-redis": {
         "dependencies": [
-          "jsr:@fedify/fedify@~2.3.16",
-          "jsr:@fedify/vocab@~2.3.16",
+          "jsr:@fedify/fedify@~2.3.17",
+          "jsr:@fedify/vocab@~2.3.17",
           "jsr:@logtape/logtape@^2.2.3",
           "npm:redis@^6.1.0"
         ],
@@ -1085,7 +1085,7 @@
       },
       "packages/botkit-sqlite": {
         "dependencies": [
-          "jsr:@fedify/vocab@~2.3.16"
+          "jsr:@fedify/vocab@~2.3.17"
         ]
       }
     }

@@ -6,6 +6,15 @@ Version 0.5.10
 
 To be released.
 
+### @fedify/botkit
+
+ -  Upgraded Fedify to 2.3.17, which fixes a security vulnerability in
+    RFC 9421 HTTP signature verification.  Fedify now requires signatures
+    to cover the relevant parts of the request.
+    [[Fedify GHSA-hf54-gfqq-c65c]]
+
+[Fedify GHSA-hf54-gfqq-c65c]: https://github.com/fedify-dev/fedify/security/advisories/GHSA-hf54-gfqq-c65c
+
 
 Version 0.5.9
 -------------
@@ -430,6 +439,20 @@ Released on July 8, 2026.
 
 [#12]: https://github.com/fedify-dev/botkit/issues/12
 [#35]: https://github.com/fedify-dev/botkit/pull/35
+
+
+Version 0.4.13
+--------------
+
+Released on December 20, 2026.
+
+### @fedify/botkit
+
+ -  Upgraded Fedify to 2.1.33, which fixes a security vulnerability in
+    RFC 9421 HTTP signature verification.  Fedify now requires signatures
+    to cover the relevant parts of the request.  \[[GHSA-hf54-gfqq-c65c]]
+
+[GHSA-hf54-gfqq-c65c]: https://github.com/fedify-dev/fedify/security/advisories/GHSA-hf54-gfqq-c65c
 
 
 Version 0.4.12

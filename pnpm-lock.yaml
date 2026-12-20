@@ -7,26 +7,26 @@ settings:
 catalogs:
   default:
     '@fedify/denokv':
-      specifier: jsr:@fedify/denokv@~2.3.16
-      version: 2.3.16
+      specifier: jsr:@fedify/denokv@~2.3.17
+      version: 2.3.17
     '@fedify/fedify':
-      specifier: ~2.3.16
-      version: 2.3.16
+      specifier: ~2.3.17
+      version: 2.3.17
     '@fedify/postgres':
-      specifier: ~2.3.16
-      version: 2.3.16
+      specifier: ~2.3.17
+      version: 2.3.17
     '@fedify/redis':
-      specifier: ~2.3.16
-      version: 2.3.16
+      specifier: ~2.3.17
+      version: 2.3.17
     '@fedify/sqlite':
-      specifier: ~2.3.16
-      version: 2.3.16
+      specifier: ~2.3.17
+      version: 2.3.17
     '@fedify/vocab':
-      specifier: ~2.3.16
-      version: 2.3.16
+      specifier: ~2.3.17
+      version: 2.3.17
     '@fedify/vocab-runtime':
-      specifier: ~2.3.16
-      version: 2.3.16
+      specifier: ~2.3.17
+      version: 2.3.17
     '@js-temporal/polyfill':
       specifier: ^0.5.1
       version: 0.5.1
@@ -44,11 +44,11 @@ catalogs:
       version: 0.2.0
 
 overrides:
-  '@jsr/fedify__fedify': ~2.3.16
-  '@jsr/fedify__uri-template': ~2.3.16
-  '@jsr/fedify__vocab': ~2.3.16
-  '@jsr/fedify__vocab-runtime': ~2.3.16
-  '@jsr/fedify__webfinger': ~2.3.16
+  '@jsr/fedify__fedify': ~2.3.17
+  '@jsr/fedify__uri-template': ~2.3.17
+  '@jsr/fedify__vocab': ~2.3.17
+  '@jsr/fedify__vocab-runtime': ~2.3.17
+  '@jsr/fedify__webfinger': ~2.3.17
 
 importers:
 
@@ -68,25 +68,25 @@ importers:
         version: link:../packages/botkit-sqlite
       '@fedify/denokv':
         specifier: 'catalog:'
-        version: '@jsr/fedify__denokv@2.3.16'
+        version: '@jsr/fedify__denokv@2.3.17'
       '@fedify/fedify':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@fedify/postgres':
         specifier: 'catalog:'
-        version: 2.3.16(@fedify/fedify@2.3.16)(postgres@3.4.9)
+        version: 2.3.17(@fedify/fedify@2.3.17)(postgres@3.4.9)
       '@fedify/redis':
         specifier: 'catalog:'
-        version: 2.3.16(@fedify/fedify@2.3.16)(ioredis@5.11.1)
+        version: 2.3.17(@fedify/fedify@2.3.17)(ioredis@5.11.1)
       '@fedify/sqlite':
         specifier: 'catalog:'
-        version: 2.3.16(@fedify/fedify@2.3.16)
+        version: 2.3.17(@fedify/fedify@2.3.17)
       '@fedify/vocab':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@fedify/vocab-runtime':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@js-temporal/polyfill':
         specifier: 'catalog:'
         version: 0.5.1
@@ -155,7 +155,7 @@ importers:
     dependencies:
       '@fedify/fedify':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@fedify/markdown-it-hashtag':
         specifier: ^0.3.0
         version: 0.3.0
@@ -164,10 +164,10 @@ importers:
         version: 0.3.0
       '@fedify/vocab':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@fedify/vocab-runtime':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@js-temporal/polyfill':
         specifier: 'catalog:'
         version: 0.5.1
@@ -210,10 +210,10 @@ importers:
         version: link:../botkit
       '@fedify/fedify':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@fedify/vocab':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@js-temporal/polyfill':
         specifier: ^0.5.1
         version: 0.5.1
@@ -235,10 +235,10 @@ importers:
         version: link:../botkit
       '@fedify/fedify':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@fedify/vocab':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@js-temporal/polyfill':
         specifier: 'catalog:'
         version: 0.5.1
@@ -260,10 +260,10 @@ importers:
         version: link:../botkit
       '@fedify/fedify':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@fedify/vocab':
         specifier: 'catalog:'
-        version: 2.3.16
+        version: 2.3.17
       '@js-temporal/polyfill':
         specifier: 'catalog:'
         version: 0.5.1
@@ -508,8 +508,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fedify/fedify@2.3.16':
-    resolution: {integrity: sha512-7VN5Cmtt7/soVe9aYmO3b7CXYq4GZNDuPVENmMdP3ojheOnnZr8TO+KU7NOd+QPgbPUXHGZE/MJxt8k4pAWv9w==}
+  '@fedify/fedify@2.3.17':
+    resolution: {integrity: sha512-TgymQFEWle2/TajGdz4dGsW16f/4OcowcnuqKyglORU/DlJ8PpaR4Nd3u2yxUSVru4S5J6bNwah4mm/RiE2pFw==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
   '@fedify/markdown-it-hashtag@0.3.0':
@@ -518,41 +518,41 @@ packages:
   '@fedify/markdown-it-mention@0.3.0':
     resolution: {integrity: sha512-4uVELsxh9AW0hzC6BVFqN59YWj6M/p6AZpwb/CQDjvcinfHyQp2yYtGDV4fBgsE5WC/ukpvU1pBNH20ts8TK4w==}
 
-  '@fedify/postgres@2.3.16':
-    resolution: {integrity: sha512-DVL7jwti+jCNJsFnw052drXvmFFrUikT4Zv1WZ30HPDXjxUu4tR2mqCkkf2/agBXIjgn4SQSoQyOIEU+7uIb1A==}
+  '@fedify/postgres@2.3.17':
+    resolution: {integrity: sha512-hNRRtmFdQCH2NIomQ9VnHTd3ztRJrwADIrq1pioD6+IIle2KEF7vsJTKneO3fQMo1Kgqc/9J5B3sV+eflhXhUg==}
     peerDependencies:
-      '@fedify/fedify': ^2.3.16
+      '@fedify/fedify': ^2.3.17
       postgres: ^3.4.7
 
-  '@fedify/redis@2.3.16':
-    resolution: {integrity: sha512-prYVLCbbiDfmoMLJDVVPED/Y89nOx9QnYrlmUW+kGMwr9LTft4FFFJ8mHHS2H5pViWWx0UgnnOzuT1zmaAhxkA==}
+  '@fedify/redis@2.3.17':
+    resolution: {integrity: sha512-p7PjU4mPzFTo0IJj1noF/6aAhRifKlgWC5J2FgUedsyVlv7QzPgeq5zKdTWpzzN6f+5XJrVl9fYgFpm86and3A==}
     peerDependencies:
-      '@fedify/fedify': ^2.3.16
+      '@fedify/fedify': ^2.3.17
       ioredis: ^5.8.2
 
-  '@fedify/sqlite@2.3.16':
-    resolution: {integrity: sha512-rAciDBb+xBJ4q0pjYJqvmWv42drKPyLlL/OxqJKgQNDk4upYXouudjeqv3O2jxS8Agd2liBRFczB4Xu5WWdJKw==}
+  '@fedify/sqlite@2.3.17':
+    resolution: {integrity: sha512-QpuS/kg1amFUNMKa+DMwPxiCfNh2E6KD5NSlXN2PfLcmYB93aER5vkIhhiMfbviuIqFqVwbbyQXE644q+P7tow==}
     peerDependencies:
-      '@fedify/fedify': ^2.3.16
+      '@fedify/fedify': ^2.3.17
 
-  '@fedify/uri-template@2.3.16':
-    resolution: {integrity: sha512-AD7kWEaMLQBTdiT3B19goN7nbGys9U3/kUUHlsWdmzlVbyPDYL4TJv77Oic34pvP0/00ONDwLbG3ZrDCwiMTWg==}
+  '@fedify/uri-template@2.3.17':
+    resolution: {integrity: sha512-HdyyboE1D3ku0vWXb0udrzjIZhtd8gK6I45w/cRm3AiC/YTTckKZSjl2sbvHoQKL17pgHftbuKBRQH7mM3d3Hw==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
-  '@fedify/vocab-runtime@2.3.16':
-    resolution: {integrity: sha512-l/koew5Wwz3WZOIGeetH/S6W4rKbmubkDwReMur0+Wl/L2Y2bFo1RSqgmChnktaMHjNFP8vUPBMj9ldDhqD8Aw==}
+  '@fedify/vocab-runtime@2.3.17':
+    resolution: {integrity: sha512-/AWORiGw4t3qkrO+icolp/VzM2MwAat2hx6fv11ZGJ9RvXkRxATSSRojEVheP14LFQiQwjfZv4moYnH1Wu1fTA==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
-  '@fedify/vocab-tools@2.3.16':
-    resolution: {integrity: sha512-AkuLxySxtLrZT5BOy1Mq+siCnxcYdxxf3bzm+gBAST/8vHak+OFEA+JMh09KP307U4yqKj/tkJQwanm2WRV2Lg==}
+  '@fedify/vocab-tools@2.3.17':
+    resolution: {integrity: sha512-5Z//C+b8G5sh1tmnuexFo5mhkpId6S8XhN6gLCtU0TxlNH77dYjojpc3XOOkYBbF8vgaoGsmN7IV9E+f1y0sMw==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
-  '@fedify/vocab@2.3.16':
-    resolution: {integrity: sha512-mECAk2bXb4yvIY91lMA9H4TRmHUQ8WAinWvJEG33hgdou4tanOvO6NElCa55q8CsJlcLGMqV5Aa6X4ovzuYs6Q==}
+  '@fedify/vocab@2.3.17':
+    resolution: {integrity: sha512-Qd88zLLfuk0kl1d0QHpg4GxWpO8g+vyHG6ElgSejfco3be+aNf4PXlpFuOPRqVUn7JIAxGImig2DCDmoSjzySA==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
-  '@fedify/webfinger@2.3.16':
-    resolution: {integrity: sha512-NOyY4mmXISm63LwrQKGnW4icKdlxkhDVCAYHkcWqT3KpAsHX1zEtUeClur3Gg1ZW6VeIGEuA+YHRTKdIYhEWgw==}
+  '@fedify/webfinger@2.3.17':
+    resolution: {integrity: sha512-M0KhkVxjWbXDzY+oGEPc8v/cxAIoxcK52jNlnhLb4PE+mMjWOHgqSc1WPzk02fvhTFtJ1sfFSmBoEWmMXjZCrA==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
   '@floating-ui/core@1.7.1':
@@ -615,23 +615,23 @@ packages:
     resolution: {integrity: sha512-hloP58zRVCRSpgDxmqCWJNlizAlUgJFqG2ypq79DCvyv9tHjRYMDOcPFjzfl/A1/YxDvRCZz8wvZvmapQnKwFQ==}
     engines: {node: '>=12'}
 
-  '@jsr/fedify__denokv@2.3.16':
-    resolution: {integrity: sha512-DRxhBeE8uEvs0erMlXs5PmTqp1ub3vkfkKrExHPAW5HheTHbAasT3SbtZymdX8FYFSJWBehhr+8zCsA3QGIkmQ==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__denokv/2.3.16.tgz}
+  '@jsr/fedify__denokv@2.3.17':
+    resolution: {integrity: sha512-/toiwl1fDKV9h+IXTeuY4WsFQrjkqbK4A4DyMyldZw5ehrOH9BSmzVsuaO8OgGXNBu2uC++Akv1sm6wfyPR+Rg==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__denokv/2.3.17.tgz}
 
-  '@jsr/fedify__fedify@2.3.16':
-    resolution: {integrity: sha512-wuu33tucbjynuWXwMUm776isc1Pxvzibnl0H3bzfTShIlssiNgALwwvKNHSoCY8xlSQxV78ftYr+wp5PC+t/MA==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__fedify/2.3.16.tgz}
+  '@jsr/fedify__fedify@2.3.17':
+    resolution: {integrity: sha512-biYUHCNGOWZOYIiWg31eo7ErPA5tVQtTIqP6SkZHbi6KuyqnTGnpVaJg43oQfG8JCHFuwKf2ZM1IshdgJ81Y9g==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__fedify/2.3.17.tgz}
 
-  '@jsr/fedify__uri-template@2.3.16':
-    resolution: {integrity: sha512-QNvjiPLiHs3Vagq9dn829nKUM5VmFhaDy/faobTR4iqiNjKSasuLJSP9S7apUxIG6SVLIpNHMiG9IuB9NA1Jyg==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__uri-template/2.3.16.tgz}
+  '@jsr/fedify__uri-template@2.3.17':
+    resolution: {integrity: sha512-EyAWaTcXa+1opwsHZaFdb26IROZShAiZaLSuNiBPY6CTd+3UWxoHjKvLFq66e7w0q6O8aGI2fFwiTq7U1A3Nnw==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__uri-template/2.3.17.tgz}
 
-  '@jsr/fedify__vocab-runtime@2.3.16':
-    resolution: {integrity: sha512-P0U1wlEVSYBjUoBeHtQJSTvgH6DlyrxS/f/UuosSxrAJp2f4axBEWPtPYJS2IFSrYMij97v+TQB6psrk9Aa1Wg==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__vocab-runtime/2.3.16.tgz}
+  '@jsr/fedify__vocab-runtime@2.3.17':
+    resolution: {integrity: sha512-waS4hCl/1qSp1rejDZjbYnP1nd5Hw8poqfqIpEcJtiAlnc1qyxYz4AAdTArpjWC/0+UaFLLIaRnJcbR3ZWckpA==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__vocab-runtime/2.3.17.tgz}
 
-  '@jsr/fedify__vocab@2.3.16':
-    resolution: {integrity: sha512-pguGk5hlIllI8HwPfdTwgkNnxR5t0XPZU58hXaxppmMeG+paH+jT6lO827pY8ChheC+dQrX+MDcWVQc9wK1nLg==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__vocab/2.3.16.tgz}
+  '@jsr/fedify__vocab@2.3.17':
+    resolution: {integrity: sha512-QnENLir0zogJrrIdMXmjvNy7bBaj4m4sZIrwr20iVPIQtTca5AwrXj5KUkTQur+jLcCrB+OX4w9KZHOr50GhCw==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__vocab/2.3.17.tgz}
 
-  '@jsr/fedify__webfinger@2.3.16':
-    resolution: {integrity: sha512-P1cb+iXL3YlCfFch0Ur8W38aUFFnoXiMDmLEVip2ztSjO5ibw73t8B4RRLwpNdZcslHkj5ykTsNRgoNc8ZMGyA==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__webfinger/2.3.16.tgz}
+  '@jsr/fedify__webfinger@2.3.17':
+    resolution: {integrity: sha512-2/p2pQ0Zt/uf8WAj4/6jK3R/YzriEzdT7xuKsaZJfte5roNnyLaDsiywaOxVodTObcn+GAOQMG4STrxZRsT1Uw==, tarball: https://npm.jsr.io/~/11/@jsr/fedify__webfinger/2.3.17.tgz}
 
   '@jsr/logtape__logtape@2.3.6':
     resolution: {integrity: sha512-zoYIvDh/nOCidJknDGH2mhtCz52fIoQw64SFy1Bc+Yi0q8SHa9qY59U4vUj4b9Xzynfd0JTwshRpbAOugiuedw==, tarball: https://npm.jsr.io/~/11/@jsr/logtape__logtape/2.3.6.tgz}
@@ -1298,6 +1298,7 @@ packages:
   dts-resolver@2.1.1:
     resolution: {integrity: sha512-3BiGFhB6mj5Kv+W2vdJseQUYW+SKVzAFJL6YNP6ursbrwy1fXHRotfHi3xLNxe4wZl/K8qbAFeCDjZLjzqxxRw==}
     engines: {node: '>=20.18.0'}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -2364,12 +2365,12 @@ snapshots:
   '@esbuild/win32-x64@0.27.2':
     optional: true
 
-  '@fedify/fedify@2.3.16':
+  '@fedify/fedify@2.3.17':
     dependencies:
-      '@fedify/uri-template': 2.3.16
-      '@fedify/vocab': 2.3.16
-      '@fedify/vocab-runtime': 2.3.16
-      '@fedify/webfinger': 2.3.16
+      '@fedify/uri-template': 2.3.17
+      '@fedify/vocab': 2.3.17
+      '@fedify/vocab-runtime': 2.3.17
+      '@fedify/webfinger': 2.3.17
       '@js-temporal/polyfill': 0.5.1
       '@logtape/logtape': 2.3.6
       '@opentelemetry/api': 1.9.1
@@ -2392,30 +2393,30 @@ snapshots:
     dependencies:
       markdown-it: 14.3.2
 
-  '@fedify/postgres@2.3.16(@fedify/fedify@2.3.16)(postgres@3.4.9)':
+  '@fedify/postgres@2.3.17(@fedify/fedify@2.3.17)(postgres@3.4.9)':
     dependencies:
-      '@fedify/fedify': 2.3.16
+      '@fedify/fedify': 2.3.17
       '@js-temporal/polyfill': 0.5.1
       '@logtape/logtape': 2.3.6
       postgres: 3.4.9
 
-  '@fedify/redis@2.3.16(@fedify/fedify@2.3.16)(ioredis@5.11.1)':
+  '@fedify/redis@2.3.17(@fedify/fedify@2.3.17)(ioredis@5.11.1)':
     dependencies:
-      '@fedify/fedify': 2.3.16
+      '@fedify/fedify': 2.3.17
       '@js-temporal/polyfill': 0.5.1
       '@logtape/logtape': 2.3.6
       ioredis: 5.11.1
 
-  '@fedify/sqlite@2.3.16(@fedify/fedify@2.3.16)':
+  '@fedify/sqlite@2.3.17(@fedify/fedify@2.3.17)':
     dependencies:
-      '@fedify/fedify': 2.3.16
+      '@fedify/fedify': 2.3.17
       '@js-temporal/polyfill': 0.5.1
       '@logtape/logtape': 2.3.6
       es-toolkit: 1.52.0
 
-  '@fedify/uri-template@2.3.16': {}
+  '@fedify/uri-template@2.3.17': {}
 
-  '@fedify/vocab-runtime@2.3.16':
+  '@fedify/vocab-runtime@2.3.17':
     dependencies:
       '@js-temporal/polyfill': 0.5.1
       '@logtape/logtape': 2.3.6
@@ -2427,18 +2428,18 @@ snapshots:
       pkijs: 3.3.3
       undici: 7.30.1
 
-  '@fedify/vocab-tools@2.3.16':
+  '@fedify/vocab-tools@2.3.17':
     dependencies:
       '@cfworker/json-schema': 4.1.1
       byte-encodings: 1.0.11
       es-toolkit: 1.52.0
       yaml: 2.9.1
 
-  '@fedify/vocab@2.3.16':
+  '@fedify/vocab@2.3.17':
     dependencies:
-      '@fedify/vocab-runtime': 2.3.16
-      '@fedify/vocab-tools': 2.3.16
-      '@fedify/webfinger': 2.3.16
+      '@fedify/vocab-runtime': 2.3.17
+      '@fedify/vocab-tools': 2.3.17
+      '@fedify/webfinger': 2.3.17
       '@js-temporal/polyfill': 0.5.1
       '@logtape/logtape': 2.3.6
       '@multiformats/base-x': 4.0.1
@@ -2448,9 +2449,9 @@ snapshots:
       jsonld: 9.0.0
       pkijs: 3.3.3
 
-  '@fedify/webfinger@2.3.16':
+  '@fedify/webfinger@2.3.17':
     dependencies:
-      '@fedify/vocab-runtime': 2.3.16
+      '@fedify/vocab-runtime': 2.3.17
       '@logtape/logtape': 2.3.6
       '@opentelemetry/api': 1.9.1
       es-toolkit: 1.46.1
@@ -2523,17 +2524,17 @@ snapshots:
     dependencies:
       jsbi: 4.3.2
 
-  '@jsr/fedify__denokv@2.3.16':
+  '@jsr/fedify__denokv@2.3.17':
     dependencies:
-      '@jsr/fedify__fedify': 2.3.16
+      '@jsr/fedify__fedify': 2.3.17
       es-toolkit: 1.52.0
 
-  '@jsr/fedify__fedify@2.3.16':
+  '@jsr/fedify__fedify@2.3.17':
     dependencies:
-      '@jsr/fedify__uri-template': 2.3.16
-      '@jsr/fedify__vocab': 2.3.16
-      '@jsr/fedify__vocab-runtime': 2.3.16
-      '@jsr/fedify__webfinger': 2.3.16
+      '@jsr/fedify__uri-template': 2.3.17
+      '@jsr/fedify__vocab': 2.3.17
+      '@jsr/fedify__vocab-runtime': 2.3.17
+      '@jsr/fedify__webfinger': 2.3.17
       '@jsr/logtape__logtape': 2.3.6
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
@@ -2545,9 +2546,9 @@ snapshots:
       json-canon: 1.0.1
       structured-field-values: 2.0.4
 
-  '@jsr/fedify__uri-template@2.3.16': {}
+  '@jsr/fedify__uri-template@2.3.17': {}
 
-  '@jsr/fedify__vocab-runtime@2.3.16':
+  '@jsr/fedify__vocab-runtime@2.3.17':
     dependencies:
       '@jsr/logtape__logtape': 2.3.6
       '@multiformats/base-x': 4.0.1
@@ -2558,17 +2559,17 @@ snapshots:
       pkijs: 3.3.3
       undici: 7.30.1
 
-  '@jsr/fedify__vocab@2.3.16':
+  '@jsr/fedify__vocab@2.3.17':
     dependencies:
-      '@jsr/fedify__vocab-runtime': 2.3.16
-      '@jsr/fedify__webfinger': 2.3.16
+      '@jsr/fedify__vocab-runtime': 2.3.17
+      '@jsr/fedify__webfinger': 2.3.17
       '@jsr/logtape__logtape': 2.3.6
       '@opentelemetry/api': 1.9.1
       es-toolkit: 1.52.0
 
-  '@jsr/fedify__webfinger@2.3.16':
+  '@jsr/fedify__webfinger@2.3.17':
     dependencies:
-      '@jsr/fedify__vocab-runtime': 2.3.16
+      '@jsr/fedify__vocab-runtime': 2.3.17
       '@jsr/logtape__logtape': 2.3.6
       '@opentelemetry/api': 1.9.1
 
