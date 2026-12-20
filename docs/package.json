@@ -3,7 +3,7 @@
     "@fedify/botkit": "workspace:",
     "@fedify/botkit-postgres": "workspace:",
     "@fedify/botkit-sqlite": "workspace:",
-    "@fedify/denokv": "jsr:@fedify/denokv@~2.1.32",
+    "@fedify/denokv": "jsr:@fedify/denokv@~2.1.33",
     "@fedify/fedify": "catalog:",
     "@fedify/postgres": "^2.1.2",
     "@fedify/redis": "^2.1.2",
